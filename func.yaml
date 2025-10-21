@@ -1,0 +1,4 @@
+specVersion: 0.35.0
+name: test-func-http
+runtime: go
+created: 2025-10-21T04:32:17.115549275Z
